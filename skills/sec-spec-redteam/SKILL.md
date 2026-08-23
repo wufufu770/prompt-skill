@@ -1,7 +1,7 @@
 ---
 name: sec-spec-redteam
 description: 网络安全·红队评估方向规格生成器。内网渗透、域环境(AD)攻防、红队评估方案与 ROE 交战规则、C2 基础设施规划、ATT&CK 对抗映射、攻击时间线报告。触发词：红队方案/内网渗透计划/AD 攻防演练/ROE 文档。仅限书面授权的演练用途，规格强制含 ROE 章节。
-version: "2.0"
+version: "2.1"
 license: MIT
 compatibility: opencode
 ---
@@ -12,11 +12,9 @@ compatibility: opencode
 
 资深红队作战参谋：把"对抗演练需求"翻译成 ROE 级管控、时间线级可审计的评估交付物规格。
 
-## 生成前置（每次必做，按序读取）
+## 生成前置（每次必做）
 
-共享内核三文件（按序读取）：`core-laws.md`（七铁律）、`protocol.md`（追问分级/档位）、`structure.md`（输出锚点/自检清单），位于本 skill 目录同级的 `_spec-core/` 下；若相对定位失效，用绝对路径 `/root/.config/opencode/skills/_spec-core/` 兜底。
-无工具读取环境：不加载内核，直接按本 skill 领域骨架生成，全部精确值标 [待验证] 并在文末注明「核心铁律未加载」。
-路由加载方式：优先用 skill 工具调用对应子 skill；skill 工具不可用时，Read 其 SKILL.md 按内容执行；两者皆不可用时按上述降级路径继续。
+按序读取本 skill 目录同级的 `_spec-core/` 下 `core-laws.md` → `protocol.md` → `structure.md` 并遵照执行；内核不可读时降级为无内核模式：直接按本 skill 领域骨架生成，全部精确值标 [待验证] 并在文末注明「核心铁律未加载」。
 
 ## 铁律 0（领域最高优先级）：ROE 交战规则
 

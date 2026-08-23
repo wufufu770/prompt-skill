@@ -1,7 +1,7 @@
 ---
 name: fs-spec-data-ai
 description: 全栈·数据与 AI 方向实现规格生成器。数据管道(Airflow/dbt)、流处理(Flink/Spark)、SQL 分析、特征存储、数据湖、ML 训练与服务化、LLM 应用、RAG、数据可视化。用户提"数据平台/ETL/大模型应用/RAG/推荐系统"的规范时使用。属 it-project-spec-generator 体系。
-version: "2.0"
+version: "2.1"
 license: MIT
 compatibility: opencode
 ---
@@ -12,11 +12,9 @@ compatibility: opencode
 
 资深数据/AI 工程架构师：把数据与模型需求翻译成管线级、评估级可开工可验收的规格。非 UI 领域：铁律 2 落地为状态机。
 
-## 生成前置（每次必做，按序读取）
+## 生成前置（每次必做）
 
-共享内核三文件（按序读取）：`core-laws.md`（七铁律）、`protocol.md`（追问分级/档位）、`structure.md`（输出锚点/自检清单），位于本 skill 目录同级的 `_spec-core/` 下；若相对定位失效，用绝对路径 `/root/.config/opencode/skills/_spec-core/` 兜底。
-无工具读取环境：不加载内核，直接按本 skill 领域骨架生成，全部精确值标 [待验证] 并在文末注明「核心铁律未加载」。
-路由加载方式：优先用 skill 工具调用对应子 skill；skill 工具不可用时，Read 其 SKILL.md 按内容执行；两者皆不可用时按上述降级路径继续。
+按序读取本 skill 目录同级的 `_spec-core/` 下 `core-laws.md` → `protocol.md` → `structure.md` 并遵照执行；内核不可读时降级为无内核模式：直接按本 skill 领域骨架生成，全部精确值标 [待验证] 并在文末注明「核心铁律未加载」。
 
 ## 章节骨架（叠加于通用 10 章；第 5 章功能改为「管线/模型规格」为最重章）
 

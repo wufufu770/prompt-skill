@@ -1,11 +1,11 @@
 ---
 name: it-project-spec-generator
 description: IT 项目实现规格生成总纲与路由器。把一句想法变成可开工、可验收的工程规格；自动路由到 13 个领域子 skill（全栈 7 + 安全 6）。触发词：生成提示词/写实现规范/详细实现规格/项目规格/设计一个系统/做个项目的规格。混合领域或跨领域需求由本 skill 直接处理。
-version: "2.0"
+version: "2.1"
 license: MIT
 compatibility: opencode
 metadata:
-  core: /root/.config/opencode/skills/_spec-core
+  core: ../_spec-core
 ---
 
 # IT Project Spec Generator v2（总纲）
@@ -16,9 +16,7 @@ metadata:
 
 ## 生成前置（每次必做）
 
-共享内核三文件（按序读取）：`core-laws.md`（七铁律）、`protocol.md`（追问分级/档位）、`structure.md`（输出锚点/自检清单），位于本 skill 目录同级的 `_spec-core/` 下；若相对定位失效，用绝对路径 `/root/.config/opencode/skills/_spec-core/` 兜底。
-无工具读取环境：不加载内核，直接按本 skill 领域骨架生成，全部精确值标 [待验证] 并在文末注明「核心铁律未加载」。
-路由加载方式：优先用 skill 工具调用对应子 skill；skill 工具不可用时，Read 其 SKILL.md 按内容执行；两者皆不可用时按上述降级路径继续。
+按序读取本 skill 目录同级的 `_spec-core/` 下 `core-laws.md` → `protocol.md` → `structure.md` 并遵照执行；内核不可读时降级为无内核模式：直接按本 skill 领域骨架生成，全部精确值标 [待验证] 并在文末注明「核心铁律未加载」。
 
 ## 领域路由表
 

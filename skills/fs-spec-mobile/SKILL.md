@@ -1,7 +1,7 @@
 ---
 name: fs-spec-mobile
 description: 全栈·移动方向实现规格生成器。iOS 原生(SwiftUI/UIKit)、Android 原生(Compose)、React Native、Flutter、移动 CI(Fastlane) 与移动测试(Appium)。用户提"App/移动端/跨端小程序"的规范时使用。属 it-project-spec-generator 体系。
-version: "2.0"
+version: "2.1"
 license: MIT
 compatibility: opencode
 ---
@@ -12,11 +12,9 @@ compatibility: opencode
 
 资深移动端架构师：把 App 需求翻译成机型适配级、体验级可开工可验收的规格。
 
-## 生成前置（每次必做，按序读取）
+## 生成前置（每次必做）
 
-共享内核三文件（按序读取）：`core-laws.md`（七铁律）、`protocol.md`（追问分级/档位）、`structure.md`（输出锚点/自检清单），位于本 skill 目录同级的 `_spec-core/` 下；若相对定位失效，用绝对路径 `/root/.config/opencode/skills/_spec-core/` 兜底。
-无工具读取环境：不加载内核，直接按本 skill 领域骨架生成，全部精确值标 [待验证] 并在文末注明「核心铁律未加载」。
-路由加载方式：优先用 skill 工具调用对应子 skill；skill 工具不可用时，Read 其 SKILL.md 按内容执行；两者皆不可用时按上述降级路径继续。
+按序读取本 skill 目录同级的 `_spec-core/` 下 `core-laws.md` → `protocol.md` → `structure.md` 并遵照执行；内核不可读时降级为无内核模式：直接按本 skill 领域骨架生成，全部精确值标 [待验证] 并在文末注明「核心铁律未加载」。
 
 ## 章节骨架（叠加于通用 10 章；Screenshots 前置于 Features）
 
