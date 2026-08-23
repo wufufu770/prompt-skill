@@ -29,6 +29,10 @@ const subSkillDirs = readdirSync(SKILLS_DIR, { withFileTypes: true })
 for (const f of ['core-laws.md', 'protocol.md', 'structure.md']) {
   if (!existsSync(join(SKILLS_DIR, KERNEL, f))) fail(`内核文件缺失: ${KERNEL}/${f}`);
 }
+// 内核加载协议（单一事实源本体）必须存在于 protocol.md，防止被误删后子 skill 引用悬空
+const protocolText = readFileSync(join(SKILLS_DIR, KERNEL, 'protocol.md'), 'utf8');
+if (!/##\s*内核加载协议/.test(protocolText)) fail(`${KERNEL}/protocol.md 缺少「内核加载协议」章节（单一事实源本体）`);
+if (!/无内核降级模式/.test(protocolText)) fail(`${KERNEL}/protocol.md 缺少无内核降级模式定义`);
 for (const dir of subSkillDirs) {
   const text = readFileSync(join(SKILLS_DIR, dir, 'SKILL.md'), 'utf8');
   for (const f of ['core-laws.md', 'protocol.md', 'structure.md']) {

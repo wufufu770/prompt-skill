@@ -9,7 +9,7 @@ IT 项目实现规格生成 skill 体系（opencode Agent Skills）。把一句�
 仓库质量不靠一次性结论，靠可重跑断言。CI（GitHub Actions）与本地执行同一脚本 `scripts/lint-skills.mjs`，断言：
 
 1. **内核完整性** — `_spec-core` 三文件存在，每个子 skill 的生成前置均引用且定位为「同级 `_spec-core/`」相对路径；
-2. **无绝对路径** — 全部 `.md` 中不得出现 `/root/`、`/home/`、`/Users/`、`C:\`（绝对路径只在特定机器成立）；
+2. **无绝对路径** — `skills/` 下全部文档不得出现绝对路径兜底（`/root/`、`/home/`、`/Users/`、`C:\` 形态；绝对路径只在特定机器成立）；
 3. **单一事实源** — 七铁律正文与内核加载协议只存在于 `_spec-core`，子 skill 一行引用，不得复制；
 4. **触发词唯一** — 跨 skill 触发词无完全重复；
 5. **frontmatter 完整** — name/description/version/license 齐备。

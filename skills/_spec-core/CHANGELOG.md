@@ -1,5 +1,12 @@
 # _spec-core CHANGELOG
 
+## 2026-08-23 内核协议收敛 + 可复现 lint
+
+- 单一事实源落地：「生成前置」三行块从 14 个子 skill 收敛为单行引用；完整内核加载协议（相对定位 / 加载顺序 / 无内核降级 / 路由三级降级）上收至 protocol.md「内核加载协议」章节
+- 删除全部 root 用户主目录形态的绝对路径兜底（含 frontmatter metadata.core → `../_spec-core`）；绝对路径只在特定机器成立，换机即失效
+- 新增 scripts/lint-skills.mjs：5 组静态断言（内核完整性、无绝对路径、内核正文零复制、触发词唯一、frontmatter schema），GitHub Actions 与本地同脚本可复现
+- 子 skill 版本号统一 2.0 → 2.1（此前 README 宣称 v2.1 而 frontmatter 停在 2.0）
+
 ## 2026-08-22 全量测试记录
 
 - L1 静态：14 skill frontmatter/必备章节/路由覆盖/铁律编号/禁词表一致性全过；修复 sec-appsec/cloud/grc 文档型交付物缺章节骨架（各补至 ≥2 围栏）
