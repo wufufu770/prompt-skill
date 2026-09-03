@@ -1,7 +1,7 @@
 ---
 name: sec-spec-appsec
 description: 网络安全·应用安全(SDL)方向规格生成器。安全开发生命周期、威胁建模(STRIDE)、代码审计方案、SAST/DAST/SCA 工具矩阵与门禁、密钥扫描、SBOM 与供应链安全、安全编码规范。触发词：SDL 流程/代码审计计划/威胁建模/供应链安全/安全门禁。属 it-project-spec-generator 体系。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -89,3 +89,9 @@ SBOM 格式与生成时机（CycloneDX/SPDX 二选一并声明 [待验证：确�
 ## 开工检查单默认项
 
 技术栈与语言清单 / 工具矩阵一行摘要 / 最先实现的 3 个内容（密钥扫描接入 → SAST 门禁 → 一份 STRIDE 表）/ 最低验收 = 主干分支门禁生效且首次全量扫描完成分诊。
+
+## 不适用（When NOT to use）
+
+- 运行时渗透测试与 SRC 挖掘归 sec-spec-web-pentest。
+- 云平台配置加固与 IAM 归 sec-spec-cloud。
+- 一次性代码修复（无 SDL 流程诉求）不适用——直接改代码，不产规格。

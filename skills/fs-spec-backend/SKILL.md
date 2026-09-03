@@ -1,7 +1,7 @@
 ---
 name: fs-spec-backend
 description: 全栈·后端方向实现规格生成器。REST/GraphQL/gRPC API、微服务、消息队列(Kafka/RabbitMQ)、任务调度、认证授权(OAuth/OIDC/JWT)、API 网关、文件存储、支付、邮件。用户提"接口设计、服务端、微服务、后端规范"时使用。属 it-project-spec-generator 体系。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -61,3 +61,9 @@ API Reference → Errors/错误码 → Examples → Deployment → Security → 
 ## 开工检查单默认项
 
 技术栈一行 / 目录草案（routes|services|repositories|migrations|tests）/ 最先实现的 3 个文件（配置加载 → 健康检查端点 → 一条垂直切片 CRUD）/ 最低验收 = 核心端点契约测试绿。
+
+## 不适用（When NOT to use）
+
+- Web 界面与交互细节归 fs-spec-frontend。
+- CI/CD、容器编排、可观测性建设归 fs-spec-devops。
+- 数据管道与模型服务归 fs-spec-data-ai。

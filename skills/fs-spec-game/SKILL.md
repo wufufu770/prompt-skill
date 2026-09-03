@@ -1,7 +1,7 @@
 ---
 name: fs-spec-game
 description: 全栈·游戏方向实现规格生成器。2D 像素/手绘、3D 动作/开放世界、Web 游戏(Three.js)、引擎插件、着色器、物理模拟、VR/AR、游戏音频。用户提"游戏/WebGL 交互/玩法原型"的规范时使用。属 it-project-spec-generator 体系。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -62,3 +62,9 @@ Architecture（场景/实体清单）→ Performance → Modding → Credits →
 ## 开工检查单默认项
 
 引擎与技术栈一行 / 场景与预制体目录草案 / 最先实现的 3 个内容（角色控制器最小版 → 一个测试关卡 → 性能埋点）/ 最低验收 = 垂直切片在最低配目标机上达档位帧率。
+
+## 不适用（When NOT to use）
+
+- 非实时应用（官网/后台/工具）归对应 fs-spec-* 领域。
+- 联机对战的服务端架构、匹配服务归 fs-spec-backend（本 skill 只管玩法与表现层）。
+- 美术资源生产流程不适用——只约束资源的技术规格（尺寸/格式/面数预算）。

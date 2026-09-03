@@ -1,7 +1,7 @@
 ---
 name: fs-spec-frontend
 description: 全栈·前端方向实现规格生成器。Web 界面类交付物：响应式官网、SPA、SSR/SSG、组件库与设计系统、微前端、PWA、浏览器扩展、CSS 与动画、跨端 H5。用户提"页面/组件库/仪表板/官网/可视化大屏"的规范与实现细节时使用。属 it-project-spec-generator 体系。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -66,3 +66,9 @@ Lighthouse（移动端节流）达档位分值；Playwright E2E 断言交互路�
 ## 开工检查单默认项
 
 技术栈一行 / 目录结构草案（pages|components|stores|api|styles）/ 最先实现的 3 个文件（设计 tokens → 布局壳 → 一个完整功能切片）/ 最低验收门槛 = 档位对应测试要求。
+
+## 不适用（When NOT to use）
+
+- 后端接口契约、数据库、部署管道细节分别归 fs-spec-backend / fs-spec-devops。
+- 原生移动 App 归 fs-spec-mobile；纯 CLI/TUI 归 fs-spec-desktop-cli。
+- 视觉创意本身（配色美学、品牌设计）不属规格范畴——本 skill 只约束可验收的实现形态。

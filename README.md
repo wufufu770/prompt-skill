@@ -2,7 +2,7 @@
 
 IT 项目实现规格生成 skill 体系（opencode Agent Skills）。把一句模糊需求变成**可开工、可验收**的工程规格：像素级、帧级、可验证。
 
-> v2.2 · 14 个领域 skill + 共享内核 · 静态完整性断言：`node scripts/lint-skills.mjs` · 迭代计划见 [ROADMAP.md](ROADMAP.md)
+> v2.3 · 14 个领域 skill + 共享内核 · 静态断言：`node scripts/lint-skills.mjs` · 行为回归：`evals/`（promptfoo）· 迭代计划见 [ROADMAP.md](ROADMAP.md)
 
 ## 质量保障（可复现）
 
@@ -12,7 +12,10 @@ IT 项目实现规格生成 skill 体系（opencode Agent Skills）。把一句�
 2. **无绝对路径** — 仓库全部 Markdown 文档（含 README/ROADMAP，不只 `skills/`）不得出现绝对路径兜底；禁用形态清单以脚本内 `ABS_PATTERNS` 为单一事实源（`/root`、`/home`、`/Users`、盘符加反斜杠等前缀形态；绝对路径只在特定机器成立，换机即失效）；
 3. **单一事实源** — 铁律正文与内核加载协议只存在于 `_spec-core`，子 skill 一行引用，不得复制；复制检测哨兵由脚本从内核「铁律 N」标题与铁律表行动态提取，内核新增铁律自动纳入保护；
 4. **触发词唯一** — 跨 skill 触发词无完全重复；
-5. **frontmatter 完整** — name/description/version/license 齐备。
+5. **frontmatter 完整** — name/description/version/license 齐备；
+6. **官方规范对齐** — name kebab-case 且与目录同名、description ≤ 1024 字符、SKILL.md < 500 行、每个子 skill 含「不适用」触发边界段（对齐 agentskills.io 规范）。
+
+行为层回归（v2.3 起）：`evals/` 用 promptfoo 断言红线拦截、禁词清零、无内核降级、档位纪律——静态绿灯之上补行为证明，见 [evals/README.md](evals/README.md)。
 
 ## 语料对标
 
@@ -49,7 +52,10 @@ skills/
 ## 安装
 
 ```bash
-# 复制全部 skill 到 opencode 全局技能目录
+# 渠道一：skills.sh（标准 skills 布局，免克隆）
+npx skills add wufufu770/prompt-skill
+
+# 渠道二：手动复制到 opencode 全局技能目录
 cp -r skills/* ~/.config/opencode/skills/
 
 # 重启 opencode 会话（技能注册表在会话启动时快照）

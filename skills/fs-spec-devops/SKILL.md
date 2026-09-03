@@ -1,7 +1,7 @@
 ---
 name: fs-spec-devops
 description: 全栈·DevOps 与基础设施方向实现规格生成器。CI/CD 流水线、IaC(Terraform/Pulumi)、容器与 K8s/Helm、可观测性(指标/日志/追踪/告警)、服务网格、云平台成本与配额、边缘 CDN。用户提"部署方案/流水线/K8s 编排/监控告警"的规范时使用。属 it-project-spec-generator 体系。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -59,3 +59,9 @@ Deployment → Operations（运维手册）→ Security → Metrics/告警 → R
 ## 开工检查单默认项
 
 环境矩阵一行摘要 / 仓库与目录草案（infra|charts|.github）/ 最先实现的 3 个内容（基础镜像 Dockerfile → 最小 CI 流水线 → 一键回滚脚本）/ 最低验收 = 从零到 staging 全自动且回滚演练通过。
+
+## 不适用（When NOT to use）
+
+- 应用代码的功能规格归对应 fs-spec-* 领域。
+- 云平台安全加固基线归 sec-spec-cloud。
+- 单机脚本类小工具不适用——过度工程化。

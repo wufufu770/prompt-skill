@@ -1,7 +1,7 @@
 ---
 name: sec-spec-redteam
 description: 网络安全·红队评估方向规格生成器。内网渗透、域环境(AD)攻防、红队评估方案与 ROE 交战规则、C2 基础设施规划、ATT&CK 对抗映射、攻击时间线报告。触发词：红队方案/内网渗透计划/AD 攻防演练/ROE 文档。仅限书面授权的演练用途，规格强制含 ROE 章节。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -84,3 +84,9 @@ ATT&CK 映射表格式：
 ## 开工检查单默认项
 
 ROE 要素一行摘要 / 基础设施清单一行 / 最先完成的 3 个动作（ROE 双签 → C2 上线登记 → 初始访问路径预案）/ 最低验收 = 报告含完整时间线 + 检测缺口清单且撤收证明齐备。
+
+## 不适用（When NOT to use）
+
+- 单点 Web/API 漏洞测试归 sec-spec-web-pentest。
+- 蓝队检测工程建设归 sec-spec-detection。
+- 无书面 ROE 时不进入任何战术细节，仅输出 ROE 模板本身。

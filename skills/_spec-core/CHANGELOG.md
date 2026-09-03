@@ -1,5 +1,16 @@
 # _spec-core CHANGELOG
 
+## 2026-09-04 v2.3 竞品吸纳落地（Round 2 结论回灌本体）
+
+- 铁律 5：验收条目增补 EARS 句式（WHEN…THE SYSTEM SHALL…）+ 需求↔任务双向追溯（任务尾注 `_Requirements: F-xx_`）
+- protocol.md：①「内核加载协议」加载顺序翻转——Read 直读磁盘为第一路径（skill 工具是会话启动快照，可能陈旧；兑现自家 2026-08-22 L2 实测结论）；②新增「澄清标记协议」——[NEEDS CLARIFICATION] 内联显式化 + [ASSUMED] 严格区分 + 元信息「待澄清」计数 + 未清零不得进实现；③新增「规格演进协议」——delta 提案/归档合并，双态纪律联动（OpenSpec 模式）
+- structure.md：元信息区第 4 行（待澄清）、第 8 章追溯列、自检清单增标记一致性项、.mdc 导出纪律（globs 限定，禁 alwaysApply）
+- 14 个子 skill：全部追加「不适用（When NOT to use）」触发边界段（superpowers 纪律）；版本统一 2.3
+- lint 断言 6（官方规范对齐）：name 与目录同名且 kebab-case、description ≤ 1024 字符、SKILL.md < 500 行、不适用段必备；防复制哨兵句随加载顺序翻转同步更新
+- 新增 evals/（promptfoo 骨架）：driver + R1/R2/R4/R5 探针配置；接入 CI 设四项前置条件，未满足不进 CI（宁可待验证不可绿灯幻觉）；R3 路由探针需宿主端 harness，挂起
+- 新增 .claude-plugin/（plugin.json + marketplace.json，version 2.3.0）：接入 Claude Code plugin 分发渠道 [待验证：`claude plugin validate .`]
+- README：安装渠道一改 `npx skills add wufufu770/prompt-skill`；质量保障清单补第 6 条与行为回归说明
+
 ## 2026-09-04 竞品对标 Round 2（github-research-2026-09.md）
 
 - 对标 SDV 工具链（spec-kit/OpenSpec/Kiro/BMAD/task-master/Agent OS）、Skills 生态（agentskills.io 规范/superpowers/skills.sh/plugin marketplace）、评测工具（promptfoo/Anthropic evals 方法论）

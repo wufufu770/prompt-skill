@@ -1,7 +1,7 @@
 ---
 name: sec-spec-grc
 description: 网络安全·治理合规与密码学方向规格生成器。等保 2.0、ISO 27001、GDPR/个保法隐私合规、风险登记册、安全度量指标、应用密码学参数(算法选择/密钥轮换)、密钥管理体系。触发词：等保测评/合规差距分析/隐私合规/加密方案选型/密钥管理制度。属 it-project-spec-generator 体系。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -83,3 +83,9 @@ compatibility: opencode
 ## 开工检查单默认项
 
 适用标准与范围一行 / 差距 Top5 一行摘要 / 最先完成的 3 个内容（条款对照表骨架 → 证据清单模板 → 风险登记册初始化）/ 最低验收 = 条款对照表全覆盖且每行有责任人。
+
+## 不适用（When NOT to use）
+
+- 技术检测规则（Sigma/YARA）归 sec-spec-detection。
+- 渗透测试方案与报告归 sec-spec-web-pentest。
+- 非合规类一般制度文档不适用——本 skill 只管可审计、可举证的治理交付物。

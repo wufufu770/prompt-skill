@@ -1,0 +1,14 @@
+{
+  "name": "prompt-skill",
+  "owner": {
+    "name": "wufufu770"
+  },
+  "plugins": [
+    {
+      "name": "prompt-skill",
+      "source": "./",
+      "description": "工程规格生成 skill 体系：共享内核 _spec-core + 14 领域薄壳，铁律驱动、验收可观测",
+      "version": "2.3.0"
+    }
+  ]
+}

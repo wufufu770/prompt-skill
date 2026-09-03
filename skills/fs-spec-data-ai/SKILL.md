@@ -1,7 +1,7 @@
 ---
 name: fs-spec-data-ai
 description: 全栈·数据与 AI 方向实现规格生成器。数据管道(Airflow/dbt)、流处理(Flink/Spark)、SQL 分析、特征存储、数据湖、ML 训练与服务化、LLM 应用、RAG、数据可视化。用户提"数据平台/ETL/大模型应用/RAG/推荐系统"的规范时使用。属 it-project-spec-generator 体系。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -53,3 +53,9 @@ Pipeline/数据流 → API → Evaluation（评估）→ Deployment → Performa
 ## 开工检查单默认项
 
 技术栈一行 / 架构草图（源→摄取→存储→处理→服务）/ 最先实现的 3 个文件（schema 定义 → 一条最小管线 → 质量检查脚本）/ 最低验收 = 最小管线端到端跑通且质量断言绿。
+
+## 不适用（When NOT to use）
+
+- 纯业务 CRUD API 归 fs-spec-backend。
+- 前端可视化大屏的实现归 fs-spec-frontend（本 skill 只管数据侧契约）。
+- 训练集群/K8s 基建细节归 fs-spec-devops。

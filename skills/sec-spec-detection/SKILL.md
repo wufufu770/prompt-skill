@@ -1,7 +1,7 @@
 ---
 name: sec-spec-detection
 description: 网络安全·蓝队检测与响应方向规格生成器。检测工程(Sigma/YARA/Suricata 规则)、SIEM 接入与字段规范化、威胁狩猎、应急响应预案(PICERL)、数字取证(DFIR)流程。触发词：检测规则/告警策略/SIEM 方案/应急响应预案/取证流程。属 it-project-spec-generator 体系。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -84,3 +84,9 @@ compatibility: opencode
 ## 开工检查单默认项
 
 日志源覆盖一行摘要 / 规则集规模与档位 / 最先实现的 3 个内容（字段规范化字典 → 5 条 P0 规则 → 一份事件分级表）/ 最低验收 = P0 规则影子运行误报率达标且有正样本佐证。
+
+## 不适用（When NOT to use）
+
+- 攻击方案与红队评估归 sec-spec-redteam / sec-spec-web-pentest。
+- 合规制度建设归 sec-spec-grc。
+- 无遥测数据源的纯理论检测规则不适用——检测工程必须绑定可查询的日志/端点。

@@ -1,7 +1,7 @@
 ---
 name: sec-spec-cloud
 description: 网络安全·云与基础设施安全方向规格生成器。IAM 最小权限、云账号基线(CIS Benchmark)、容器与 K8s 安全(策略/RBAC/网络策略/镜像)、密钥管理(Vault/KMS)、CSPM 配置审计、零信任网络分段。触发词：云安全加固/K8s 安全/IAM 设计/镜像安全/零信任方案。属 it-project-spec-generator 体系。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -82,3 +82,9 @@ compatibility: opencode
 ## 开工检查单默认项
 
 资产与环境清单 / 基线差距 Top5 一行摘要 / 最先实现的 3 个内容（MFA 全员强制 → 公开暴露清零 → 审计日志接入）/ 最低验收 = 控制项表全部有自动化检测且高危告警链路可达人。
+
+## 不适用（When NOT to use）
+
+- 主机/网络渗透测试归 sec-spec-redteam。
+- 代码级漏洞审计归 sec-spec-appsec。
+- 等保测评与合规制度文档归 sec-spec-grc。

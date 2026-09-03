@@ -1,0 +1,9 @@
+{
+  "name": "prompt-skill",
+  "description": "把一句模糊需求变成可开工、可验收的工程规格：共享内核 + 14 领域薄壳的 Agent Skills 规格生成体系",
+  "version": "2.3.0",
+  "author": {
+    "name": "wufufu770"
+  },
+  "license": "MIT"
+}

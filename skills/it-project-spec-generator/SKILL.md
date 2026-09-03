@@ -1,7 +1,7 @@
 ---
 name: it-project-spec-generator
 description: IT 项目实现规格生成总纲与路由器。把一句想法变成可开工、可验收的工程规格；自动路由到 13 个领域子 skill（全栈 7 + 安全 6）。触发词：生成提示词/写实现规范/详细实现规格/项目规格/设计一个系统/做个项目的规格。混合领域或跨领域需求由本 skill 直接处理。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 metadata:
@@ -50,3 +50,8 @@ metadata:
 
 - 子 skill 只含领域知识（骨架/要点/句型/验收惯例），铁律与流程一律引用 _spec-core，禁止在子 skill 内复制铁律正文。
 - 本 skill 不承载领域细节，只负责路由、跨领域合并、以及无匹配时的通用处理。
+
+## 不适用（When NOT to use）
+
+- 需求已明确属于单一领域时，直接加载对应子 skill，不经过本总纲重复追问。
+- 零档微改动（单文件小改、意图无歧义）不产规格，直接执行。

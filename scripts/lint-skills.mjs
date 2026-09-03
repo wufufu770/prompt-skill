@@ -89,7 +89,7 @@ const sentinels = lawHeadings.concat(lawTableRows);
 if (sentinels.length < 8) {
   fail(`${KERNEL}/core-laws.md 哨兵提取异常（仅 ${sentinels.length} 条，铁律标题+表行应 ≥ 8），请检查内核格式`);
 }
-const convergedSentences = ['共享内核三文件', '路由加载方式：优先用 skill 工具', '无工具读取环境：不加载内核'];
+const convergedSentences = ['共享内核三文件', '路由加载方式：优先用 skill 工具', '路由加载方式：Read 直读磁盘', '无工具读取环境：不加载内核'];
 for (const dir of subSkillDirs) {
   const text = readFileSync(join(SKILLS_DIR, dir, 'SKILL.md'), 'utf8');
   for (const s of sentinels) if (text.includes(s)) fail(`${dir}/SKILL.md 复制了内核铁律正文: ${s.slice(0, 40)}…`);
@@ -127,6 +127,22 @@ for (const dir of subSkillDirs) {
   }
 }
 
+// ---------- 断言 6：agentskills.io 官方规范对齐 + 触发边界 ----------
+const NAME_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+for (const dir of subSkillDirs) {
+  const raw = readFileSync(join(SKILLS_DIR, dir, 'SKILL.md'), 'utf8');
+  const head = frontmatterBlock(raw, `${dir}/SKILL.md`);
+  const name = head.match(/^name:\s*(\S+)\s*$/m)?.[1];
+  if (!name) fail(`${dir}/SKILL.md frontmatter 缺少 name`);
+  else if (name !== dir) fail(`${dir}/SKILL.md name「${name}」与目录名不一致（官方规范要求）`);
+  else if (!NAME_RE.test(name)) fail(`${dir}/SKILL.md name「${name}」不符合 kebab-case（官方规范）`);
+  const desc = head.match(/^description:\s*(.+)$/m)?.[1] ?? '';
+  if (desc.length > 1024) fail(`${dir}/SKILL.md description 超长（${desc.length} > 1024 字符，官方规范上限）`);
+  const lineCount = raw.split('\n').length;
+  if (lineCount >= 500) fail(`${dir}/SKILL.md 体量 ${lineCount} 行（官方建议 < 500 行，超出应下沉内核或 references）`);
+  if (!/^## 不适用/m.test(raw)) fail(`${dir}/SKILL.md 缺少「## 不适用（When NOT to use）」触发边界段`);
+}
+
 // ---------- 结果 ----------
 if (failures.length) {
   console.error(`✗ lint-skills 失败（${failures.length} 项）：`);
@@ -135,5 +151,5 @@ if (failures.length) {
 }
 console.log(
   `✓ lint-skills 通过：${subSkillDirs.length} 个子 skill + ${KERNEL}，触发词 ${triggerOwner.size} 个全部唯一，` +
-    `铁律哨兵 ${sentinels.length} 条（动态提取）`
+    `铁律哨兵 ${sentinels.length} 条（动态提取），官方规范对齐断言通过`
 );

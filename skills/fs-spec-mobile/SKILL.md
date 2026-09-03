@@ -1,7 +1,7 @@
 ---
 name: fs-spec-mobile
 description: 全栈·移动方向实现规格生成器。iOS 原生(SwiftUI/UIKit)、Android 原生(Compose)、React Native、Flutter、移动 CI(Fastlane) 与移动测试(Appium)。用户提"App/移动端/跨端小程序"的规范时使用。属 it-project-spec-generator 体系。
-version: "2.2"
+version: "2.3"
 license: MIT
 compatibility: opencode
 ---
@@ -56,3 +56,9 @@ Architecture → Platforms（平台差异表）→ Testing → Troubleshooting
 ## 开工检查单默认项
 
 技术栈一行 / 目录草案（features|core|design-system）/ 最先实现的 3 个文件（主题 tokens → 导航壳 → 一个完整页面切片）/ 最低验收 = 冒烟用例在目标最低版本真机通过。
+
+## 不适用（When NOT to use）
+
+- 移动端 Web/H5 页面归 fs-spec-frontend。
+- App 的服务端 API 归 fs-spec-backend。
+- 手机游戏玩法与表现层归 fs-spec-game。
