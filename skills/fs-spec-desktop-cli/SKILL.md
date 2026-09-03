@@ -1,7 +1,7 @@
 ---
 name: fs-spec-desktop-cli
 description: 全栈·桌面与 CLI 方向实现规格生成器。Electron、Tauri、WPF/WinUI、Qt、macOS 原生、Linux GTK、终端 TUI(Textual/Bubble Tea)、命令行工具。用户提"桌面应用/命令行工具/终端程序"的规范时使用。属 it-project-spec-generator 体系。
-version: "2.1"
+version: "2.2"
 license: MIT
 compatibility: opencode
 ---

@@ -1,7 +1,7 @@
 ---
 name: fs-spec-devops
 description: 全栈·DevOps 与基础设施方向实现规格生成器。CI/CD 流水线、IaC(Terraform/Pulumi)、容器与 K8s/Helm、可观测性(指标/日志/追踪/告警)、服务网格、云平台成本与配额、边缘 CDN。用户提"部署方案/流水线/K8s 编排/监控告警"的规范时使用。属 it-project-spec-generator 体系。
-version: "2.1"
+version: "2.2"
 license: MIT
 compatibility: opencode
 ---

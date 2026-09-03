@@ -1,7 +1,7 @@
 ---
 name: sec-spec-grc
 description: 网络安全·治理合规与密码学方向规格生成器。等保 2.0、ISO 27001、GDPR/个保法隐私合规、风险登记册、安全度量指标、应用密码学参数(算法选择/密钥轮换)、密钥管理体系。触发词：等保测评/合规差距分析/隐私合规/加密方案选型/密钥管理制度。属 it-project-spec-generator 体系。
-version: "2.1"
+version: "2.2"
 license: MIT
 compatibility: opencode
 ---

@@ -1,7 +1,7 @@
 ---
 name: sec-spec-detection
 description: 网络安全·蓝队检测与响应方向规格生成器。检测工程(Sigma/YARA/Suricata 规则)、SIEM 接入与字段规范化、威胁狩猎、应急响应预案(PICERL)、数字取证(DFIR)流程。触发词：检测规则/告警策略/SIEM 方案/应急响应预案/取证流程。属 it-project-spec-generator 体系。
-version: "2.1"
+version: "2.2"
 license: MIT
 compatibility: opencode
 ---

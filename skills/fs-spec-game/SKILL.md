@@ -1,7 +1,7 @@
 ---
 name: fs-spec-game
 description: 全栈·游戏方向实现规格生成器。2D 像素/手绘、3D 动作/开放世界、Web 游戏(Three.js)、引擎插件、着色器、物理模拟、VR/AR、游戏音频。用户提"游戏/WebGL 交互/玩法原型"的规范时使用。属 it-project-spec-generator 体系。
-version: "2.1"
+version: "2.2"
 license: MIT
 compatibility: opencode
 ---
