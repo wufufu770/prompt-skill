@@ -1,5 +1,12 @@
 # _spec-core CHANGELOG
 
+## 2026-09-04 竞品对标 Round 2（github-research-2026-09.md）
+
+- 对标 SDV 工具链（spec-kit/OpenSpec/Kiro/BMAD/task-master/Agent OS）、Skills 生态（agentskills.io 规范/superpowers/skills.sh/plugin marketplace）、评测工具（promptfoo/Anthropic evals 方法论）
+- 关键定案：evals/ 基座改用 promptfoo + 官方 CI Action（替代 ROADMAP 自研 runner 方案）；新增 description 触发纪律（superpowers：description 只写触发条件 + When NOT to use）；EARS 句式与需求↔任务双向追溯、[NEEDS CLARIFICATION] 标记、clarify 协议、delta spec 归档演进列入 P1；分发双渠道 P2 升 P1
+- 不吸收并记录理由：BMAD 多角色流水线、task-master 执行侧系统、spec-kit 重型 CLI 管道、Kiro 免审批模式、Braintrust SaaS
+- 详见 github-research-2026-09.md；回灌节奏以 ROADMAP.md 为准
+
 ## 2026-09-04 v2.2 环境依赖清理 + lint 强化 + ROADMAP
 
 - 铁律 7 去产品绑定：文档查证从「context7 优先」改为「任一可用的文档查询工具/服务，无最优先工具时顺延下一来源」——消除与绝对路径同类的特定环境依赖

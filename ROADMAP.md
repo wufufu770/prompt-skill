@@ -1,6 +1,6 @@
 # ROADMAP — 迭代方案
 
-> 更新：2026-09-04 · 基线 v2.2 · 原则：覆盖面够了（14 域），领域壳子暂不再扩；下一阶段全部增量投向两件事——**证明行为符合声明**（评测层）与**让反馈能流回来**（复盘闭环）。
+> 更新：2026-09-04 · 基线 v2.2 · 竞品对标见 [_spec-core/github-research-2026-09.md](skills/_spec-core/github-research-2026-09.md)（SDV 工具链 / Skills 生态 / 评测工具的吸纳清单）· 原则：覆盖面够了（14 域），领域壳子暂不再扩；下一阶段全部增量投向两件事——**证明行为符合声明**（评测层）与**让反馈能流回来**（复盘闭环）。
 
 ## P0 行为层（v2.3 主体）
 
@@ -9,6 +9,8 @@
 现状：lint 全部是静态文本断言；行为主张（内核被加载、禁词清零、无授权拒出攻击细节、路由正确）只有过一次手动测试（2026-08-22，L3 4/4 PASS），不可重跑、不在 CI。改内核措辞后 CI 照样绿灯，行为可能已劣化而仓库无从得知。
 
 方案：
+
+> **技术栈定案（2026-09 竞品调研）**：不自研 runner，基座用 promptfoo——探针写进 `promptfooconfig.yaml`（`contains-all` 等机械断言 + `llm-rubric` judge），CI 用官方 `promptfoo/promptfoo-action@v1`，`fail-on-threshold: 80` 做基线门禁，`repeat` + `repeat-min-pass` 兜输出抖动；判分方法论按 Anthropic《Demystifying evals》：正负探针配对、分维度隔离 judge、rubric 含 Unknown 退路、评产出不评路径。详见 github-research-2026-09.md 第 A/B 项。
 
 ```
 evals/
@@ -49,6 +51,10 @@ CHANGELOG 的 L2 实测结论（2026-08-22）：skill 工具返回的是会话�
 
 改法：Read 直读磁盘为第一路径，skill 工具降为兜底。同步更新 lint 断言 3 中对应的防复制哨兵句（旧句式已写入 `convergedSentences`，翻转后必须一起换，否则断言失真）。
 
+### 4. description 触发纪律（Round 2 竞品吸纳）
+
+superpowers 的技能写作结论：description 只写触发条件（"Use when…"句式）并补「When NOT to use」段；描述里写流程摘要会诱导 agent 抄近路跳过正文步骤。现状 14 个薄壳 description 含大量子形态/流程清单，需要改写为纯触发式，lint 新增对应断言（含触发语、不含流程摘要句式）。
+
 ## P1 结构性（v2.4 – v2.5）
 
 ### 4. 档位表领域下沉
@@ -71,6 +77,13 @@ CHANGELOG 的 L2 实测结论（2026-08-22）：skill 工具返回的是会话�
 现状：跨域需求只有「由总纲直接处理」一句；骨架让渡、各域增补铁律的适用性、档位冲突取谁，全未定义——而跨域是真实需求里最常见的形态。
 
 方案：protocol.md 新增「跨域规格合成」节：主域 = 交付面最重者；骨架主域优先、次域增补铁律全部生效；档位冲突取严；第 3/6 章仅主域含 UI 时保留。配 ≥ 3 个黄金示例（如小程序商城 = mobile + backend）。
+
+### 8. 竞品吸纳增量（Round 2，随就近版本实施）
+
+- **EARS 句式 + 双向追溯**（Kiro）：`WHEN <条件> THE SYSTEM SHALL <可观测行为>` 作为验收条目句型并入内核铁律 5；任务编号尾注 `_Requirements: N.M_` 追溯列，与跨域合并协议同版实施。
+- **规格演进协议**（OpenSpec delta/归档）：brownfield 与 retro 复用「delta 提案 → 归档合并回主规格」目录约定，delta 期 [待验证]、归档时转 [已验证]，与 kernel-version 锚同版。
+- **[NEEDS CLARIFICATION] + clarify 协议**（spec-kit）：内联模糊标记可统计可清零；追问升级为「≤5 靶向问题、选项表格附 trade-off、答案回写、残余打 [ASSUMED]」，升级 protocol.md 追问节。
+- **分发双渠道**（原 P2-8 前置为本项）：仓库根即 `npx skills add wufufu770/prompt-skill` 可装；`.claude-plugin/marketplace.json` 打包 14 薄壳为单 plugin（version 字段即发布纪律）；CI 追加 `skills-ref validate`；README 投 awesome-claude-skills / awesome-agent-skills。
 
 ## P2 机会性
 
