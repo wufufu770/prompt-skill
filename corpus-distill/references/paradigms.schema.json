@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://corpus-distill.local/schemas/paradigms.schema.json",
+  "title": "corpus-distill 范式卡",
+  "description": "统一建模两类知识单元：A 路形态范式（清洗后的回复骨架，is_skeleton=true）与 C 路领域知识（一次性真答案，is_skeleton=false）。v1 的每条 entry 升级为一张范式卡：pattern 是可复用的内容本体，applies_to 是适用场景（不带噪声 response）。",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "route",
+    "capability",
+    "domain",
+    "pattern",
+    "is_skeleton",
+    "applies_to",
+    "provenance_note",
+    "source_ref"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 2
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^PC[AC][0-9A-F]{10}$",
+      "description": "范式卡 id：PCA- = A 路形态范式，PCC- = C 路领域知识"
+    },
+    "route": {
+      "type": "string",
+      "enum": [
+        "A",
+        "C"
+      ]
+    },
+    "capability": {
+      "type": "string",
+      "enum": [
+        "qa",
+        "instruction",
+        "code",
+        "reasoning",
+        "writing",
+        "dialogue"
+      ]
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 40,
+      "pattern": "^[^|]+(-[^|]+)?$",
+      "description": "细分领域，形如 <族>-<细分> 或 <族>"
+    },
+    "quality_tier": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "S",
+        "A",
+        "B",
+        null
+      ],
+      "description": "质量档（仅 A 路有）。与 difficulty 是两个独立轴，不得合并"
+    },
+    "difficulty": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "低",
+        "中",
+        "高",
+        null
+      ],
+      "description": "难度（仅 C 路有）"
+    },
+    "score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 10,
+      "description": "质量分（仅 A 路有，0-10）。C 路为 null，不臆造"
+    },
+    "langs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "zh",
+          "en"
+        ]
+      },
+      "uniqueItems": true,
+      "description": "该卡覆盖的语种。A 路由实例聚合；C 路为 null 时表示闭池未记录"
+    },
+    "pattern": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 2000,
+      "description": "内容本体。A 路 = 清洗后的形态骨架（已剥离注入的 prompt 片段）；C 路 = 一次性真答案原文（不清洗）"
+    },
+    "is_skeleton": {
+      "type": "boolean",
+      "description": "true = 形态范式骨架，**禁止照抄交付**；false = C 路可直接复用的领域知识"
+    },
+    "applies_to": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "description": "适用场景。记录触发该卡的原始 prompt 摘要与来源，不重复存噪声 response",
+      "items": {
+        "type": "object",
+        "required": [
+          "prompt_excerpt"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "prompt_excerpt": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          },
+          "dataset": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "entry_sample_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sha256_16": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{16}$"
+          },
+          "lang": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "zh",
+              "en",
+              null
+            ]
+          },
+          "tier": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 160
+          }
+        }
+      }
+    },
+    "provenance_note": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 160,
+      "description": "本卡溯源口径摘要（短）。完整公共口径见 references/provenance-policy.md"
+    },
+    "source_ref": {
+      "type": "object",
+      "required": [
+        "provenance_key"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "dataset": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "wave": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "entry_sample_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sha256_16": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "provenance_key": {
+          "type": "string",
+          "pattern": "^[A-Z]{1,2}-\\d{1,2}$"
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "response_requirements_derived": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "仅 A 路：由 prompt 派生的回复形态要求"
+    }
+  }
+}

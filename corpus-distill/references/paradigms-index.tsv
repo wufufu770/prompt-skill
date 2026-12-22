@@ -1,0 +1,415 @@
+id	route	capability	domain	quality_tier	difficulty	langs	is_skeleton	applies	pattern_chars
+PCA4B224EE4D1	A	code	代码-通用	S		zh	1	3	68
+PCA7F1FEBCAFE	A	code	代码-通用	S		en	1	3	258
+PCAB28C232018	A	code	代码-通用	S		en	1	2	185
+PCABFEF1E3E3A	A	code	代码-通用	S		en	1	3	194
+PCAF61F06E0BF	A	code	代码-通用	A		en	1	1	248
+PCA1349F30829	A	dialogue	对话-通用	A		zh	1	1	77
+PCA13ADAE959A	A	dialogue	对话-通用	B		en	1	1	227
+PCA151900C50A	A	dialogue	对话-通用	B		en	1	1	229
+PCA360FB4BC1A	A	dialogue	对话-通用	A		en	1	3	176
+PCA717955E621	A	dialogue	对话-通用	A		en	1	3	224
+PCAA1F0ACB15B	A	dialogue	对话-通用	A		en	1	2	164
+PCAA68CB4DBC7	A	dialogue	对话-通用	A		en	1	1	228
+PCAA6A2D75B25	A	dialogue	对话-通用	S		zh	1	3	74
+PCAE9734EEEAB	A	dialogue	对话-通用	S		zh	1	3	69
+PCA47163A15A4	A	instruction	指令-通用	S		zh	1	1	32
+PCA4B59F26331	A	instruction	指令-通用	S		en	1	1	199
+PCA65C20B99F1	A	instruction	指令-通用	S		zh	1	1	72
+PCA908CF7E916	A	instruction	指令-通用	S		en	1	3	179
+PCAAFA1F6C9B3	A	instruction	指令-通用	S		en	1	1	201
+PCAB488D3FA13	A	instruction	指令-通用	S		zh	1	1	100
+PCADF810A896E	A	instruction	指令-通用	S		en	1	3	210
+PCA32AD7E6CFF	A	qa	知识-通用	S		en	1	1	215
+PCA393A014CC8	A	qa	知识-通用	S		en	1	3	210
+PCA4258211567	A	qa	知识-通用	B		en	1	1	215
+PCA4C9CF9B149	A	qa	知识-通用	B		en	1	1	215
+PCA6B5A624865	A	qa	知识-通用	A		en	1	1	215
+PCA9E1D95E534	A	qa	知识-通用	A		en	1	1	214
+PCAA97D21DFDF	A	qa	知识-通用	A		en	1	1	215
+PCAE480150FA8	A	qa	知识-通用	A		en	1	1	215
+PCAF62FFA9DB3	A	qa	知识-通用	S		en	1	1	214
+PCAFCC0B20F47	A	qa	知识-通用	S		en	1	3	167
+PCA1443EA4993	A	reasoning	推理-通用	A		en	1	1	255
+PCA26C189DD57	A	reasoning	推理-通用	B		zh	1	2	66
+PCA49B90F72A4	A	reasoning	推理-通用	S		en	1	3	264
+PCA4EAF400D9A	A	reasoning	推理-通用	A		en	1	1	268
+PCA545272C3C4	A	reasoning	推理-通用	S		zh	1	3	67
+PCA6DCBFBC278	A	reasoning	推理-通用	S		en	1	3	200
+PCAAEB9DB1336	A	reasoning	推理-通用	S		en	1	1	252
+PCAC2289BB68E	A	reasoning	推理-通用	S		en	1	1	190
+PCA40071B6FA2	A	writing	写作-通用	S		zh	1	1	68
+PCA452DCEA2D6	A	writing	写作-通用	S		en	1	1	202
+PCA5E11E8CF53	A	writing	写作-通用	S		en	1	3	164
+PCA87D8A68686	A	writing	写作-通用	S		en	1	1	152
+PCA8E3825003B	A	writing	写作-通用	S		en	1	1	217
+PCA9E785567C1	A	writing	写作-通用	A		en	1	1	154
+PCACF9F762075	A	writing	写作-通用	S		en	1	3	212
+PCADDF338E66B	A	writing	写作-通用	S		en	1	1	166
+PCAFD51C3788A	A	writing	写作-通用	S		en	1	1	154
+PCC1FF0939EBF	C	code	Bug 定位		中		0	1	133
+PCC2A9F4967CA	C	code	Bug 定位		中		0	1	159
+PCC3E85ECB003	C	code	Bug 定位		中		0	1	122
+PCC4513BA161D	C	code	Bug 定位		中		0	1	198
+PCC5F98CE9327	C	code	Bug 定位		中		0	1	157
+PCC956FBB6815	C	code	Bug 定位		中		0	1	157
+PCCA4C8D29F26	C	code	Bug 定位		中		0	1	188
+PCCACD6673D87	C	code	Bug 定位		中		0	1	139
+PCCCE9A2A716D	C	code	Bug 定位		中		0	1	139
+PCCE997E630DC	C	code	Bug 定位		中		0	1	134
+PCCED26872BA2	C	code	Bug 定位		中		0	1	171
+PCCF2B0F3CCAF	C	code	Bug 定位		中		0	1	137
+PCC0E62D6E4CD	C	code	代码审查		中		0	1	73
+PCC60082ECAD3	C	code	代码审查		中		0	1	86
+PCC737D2BB68F	C	code	代码审查		中		0	1	65
+PCC943A337DB9	C	code	代码审查		中		0	1	109
+PCC9E3D383761	C	code	代码审查		中		0	1	101
+PCCA16A507A2B	C	code	代码审查		中		0	1	96
+PCCC03C5D43F9	C	code	代码审查		中		0	1	89
+PCCC08A3F2E2C	C	code	代码审查		中		0	1	126
+PCC0D6FFFC5B4	C	code	代码讲解		中		0	1	130
+PCC113F30A02F	C	code	代码讲解		中		0	1	159
+PCC179E24FB84	C	code	代码讲解		中		0	1	169
+PCC1A73776167	C	code	代码讲解		中		0	1	122
+PCC2046796888	C	code	代码讲解		中		0	1	101
+PCC3A3F80C807	C	code	代码讲解		中		0	1	175
+PCC4A1F8A8F93	C	code	代码讲解		中		0	1	121
+PCC585D37685E	C	code	代码讲解		中		0	1	130
+PCC5D0AFEC0FD	C	code	代码讲解		中		0	1	194
+PCC6476531E50	C	code	代码讲解		中		0	1	130
+PCC6CA8AA7843	C	code	代码讲解		中		0	1	145
+PCC77730166BA	C	code	代码讲解		中		0	1	141
+PCC7A0E5B0F7D	C	code	代码讲解		中		0	1	164
+PCC818E0636AC	C	code	代码讲解		中		0	1	120
+PCC8739EE9B0E	C	code	代码讲解		中		0	1	129
+PCC9019F70C25	C	code	代码讲解		中		0	1	146
+PCC99CD5EDCD7	C	code	代码讲解		中		0	1	144
+PCCB46D378910	C	code	代码讲解		中		0	1	146
+PCCCABD04373A	C	code	代码讲解		中		0	1	160
+PCCCB4DA6393B	C	code	代码讲解		中		0	1	190
+PCCD19F9049E4	C	code	代码讲解		中		0	1	161
+PCCD495FE1343	C	code	代码讲解		中		0	1	135
+PCCE0264CEC68	C	code	代码讲解		中		0	1	105
+PCCE3BD6DE999	C	code	代码讲解		中		0	1	118
+PCCEA4EEEBDDB	C	code	代码讲解		中		0	1	159
+PCCF2454E838F	C	code	代码讲解		中		0	1	173
+PCCF6912B1EDD	C	code	代码讲解		中		0	1	137
+PCC01EB0060B7	C	code	命令行实操		中		0	1	209
+PCC1B34AD6A38	C	code	命令行实操		中		0	1	399
+PCC596DE03B0A	C	code	命令行实操		中		0	1	327
+PCC7B6A18E513	C	code	命令行实操		中		0	1	159
+PCC92584FE772	C	code	命令行实操		中		0	1	296
+PCC206916AC56	C	code	脚本编写		中		0	1	271
+PCC2A3F1966A3	C	code	脚本编写		中		0	1	286
+PCC2EBB2372C2	C	code	脚本编写		中		0	1	299
+PCC2EE1A7E7DC	C	code	脚本编写		中		0	1	290
+PCC2F340EBEA0	C	code	脚本编写		中		0	1	412
+PCC30FC7FA87E	C	code	脚本编写		中		0	1	268
+PCC33BA30E755	C	code	脚本编写		中		0	1	338
+PCC37A04176DC	C	code	脚本编写		中		0	1	280
+PCC4325D198BC	C	code	脚本编写		中		0	1	334
+PCC4FFC1D40C6	C	code	脚本编写		中		0	1	507
+PCC6405FF52C7	C	code	脚本编写		中		0	1	471
+PCC9EBD8EF21A	C	code	脚本编写		中		0	1	323
+PCCA26356DA83	C	code	脚本编写		中		0	1	310
+PCCC80486A2F7	C	code	脚本编写		中		0	1	291
+PCCE613A8BB4F	C	code	脚本编写		中		0	1	290
+PCC05700BA134	C	dialogue	协作对话-口径澄清		中		0	1	153
+PCC2DB2245275	C	dialogue	协作对话-口径澄清		中		0	1	202
+PCC48DFC345F9	C	dialogue	协作对话-口径澄清		中		0	1	166
+PCC4E4E423470	C	dialogue	协作对话-口径澄清		中		0	1	150
+PCC74154B22BB	C	dialogue	协作对话-口径澄清		中		0	1	154
+PCC89AF15464D	C	dialogue	协作对话-口径澄清		中		0	1	158
+PCC8C717B9342	C	dialogue	协作对话-口径澄清		中		0	1	194
+PCCA52097F9B1	C	dialogue	协作对话-口径澄清		中		0	1	310
+PCCBF59439F61	C	dialogue	协作对话-口径澄清		中		0	1	217
+PCCC052D2177E	C	dialogue	协作对话-口径澄清		中		0	1	195
+PCCCE4E1752AA	C	dialogue	协作对话-口径澄清		中		0	1	187
+PCCDFF2E6EC9B	C	dialogue	协作对话-口径澄清		中		0	1	170
+PCCE652441C13	C	dialogue	协作对话-口径澄清		中		0	1	205
+PCCEFA5BE4F6A	C	dialogue	协作对话-口径澄清		中		0	1	159
+PCC0ADE6FED0F	C	dialogue	协作对话-回执报告		中		0	1	297
+PCC4641E6EAB9	C	dialogue	协作对话-回执报告		中		0	1	115
+PCCBA1E2E17BE	C	dialogue	协作对话-回执报告		中		0	1	133
+PCCC8BB894F67	C	dialogue	协作对话-回执报告		中		0	1	248
+PCCD6CB0476B8	C	dialogue	协作对话-回执报告		中		0	1	216
+PCCF2B978F1E1	C	dialogue	协作对话-回执报告		中		0	1	143
+PCC1CACB9E3B4	C	dialogue	协作对话-批复申请		中		0	1	217
+PCC5BAB3ECACA	C	dialogue	协作对话-批复申请		中		0	1	249
+PCC971EE28848	C	dialogue	协作对话-批复申请		中		0	1	263
+PCCADB7A4583E	C	dialogue	协作对话-批复申请		中		0	1	162
+PCCB0FFC4499C	C	dialogue	协作对话-批复申请		中		0	1	227
+PCCB272795D81	C	dialogue	协作对话-批复申请		中		0	1	162
+PCCBB34E81E90	C	dialogue	协作对话-批复申请		中		0	1	269
+PCCF645684603	C	dialogue	协作对话-批复申请		中		0	1	146
+PCC0D098CFBE0	C	dialogue	协作对话-技术求助		中		0	1	151
+PCC29D39BEAAB	C	dialogue	协作对话-技术求助		中		0	1	130
+PCC2A6B347E92	C	dialogue	协作对话-技术求助		中		0	1	151
+PCC7ABA9CCD4D	C	dialogue	协作对话-技术求助		中		0	1	151
+PCC81EBD2A6D8	C	dialogue	协作对话-技术求助		中		0	1	215
+PCC92E7B05E94	C	dialogue	协作对话-技术求助		中		0	1	148
+PCCB44216C99A	C	dialogue	协作对话-技术求助		中		0	1	118
+PCCDCFDD636F1	C	dialogue	协作对话-技术求助		中		0	1	198
+PCCE69BDEA773	C	dialogue	协作对话-技术求助		中		0	1	138
+PCC11B373ECFB	C	dialogue	协作对话-风险处置		中		0	1	143
+PCC200AC5EDFF	C	dialogue	协作对话-风险处置		中		0	1	263
+PCC595ADD80E7	C	dialogue	协作对话-风险处置		中		0	1	212
+PCC5F2DA4B724	C	dialogue	协作对话-风险处置		中		0	1	234
+PCC6AB7E66A56	C	dialogue	协作对话-风险处置		中		0	1	162
+PCC6B45491217	C	dialogue	协作对话-风险处置		中		0	1	162
+PCC77D64B33E6	C	dialogue	协作对话-风险处置		中		0	1	191
+PCC81EB6F7AA0	C	dialogue	协作对话-风险处置		中		0	1	203
+PCC868D877D6D	C	dialogue	协作对话-风险处置		中		0	1	170
+PCCDF858524A5	C	dialogue	协作对话-风险处置		中		0	1	201
+PCCF334EF11B6	C	dialogue	协作对话-风险处置		中		0	1	162
+PCCFF75B1825E	C	dialogue	协作对话-风险处置		中		0	1	196
+PCC3944BEF0DA	C	instruction	工程写作-指令跟随		中		0	1	83
+PCC561A5DEDB1	C	instruction	工程写作-指令跟随		中		0	1	66
+PCCAAE48B4DE7	C	instruction	工程写作-指令跟随		低		0	1	73
+PCCC48F6B1858	C	instruction	工程写作-指令跟随		中		0	1	74
+PCCD749E27570	C	instruction	工程写作-指令跟随		低		0	1	66
+PCCD74D29ACE2	C	instruction	工程写作-指令跟随		中		0	1	127
+PCC955ABC92A2	C	instruction	工程写作-摘要表		中		0	1	164
+PCC994F6EC6B6	C	instruction	工程写作-摘要表		中		0	1	186
+PCCF8FF007CE0	C	instruction	工程写作-摘要表		中		0	1	169
+PCC20D315DF5C	C	instruction	工程写作-表格化		中		0	1	221
+PCC80A6182081	C	instruction	工程写作-表格化		中		0	1	221
+PCC85E5342526	C	instruction	工程写作-表格化		中		0	1	218
+PCC998F56A4C6	C	instruction	工程写作-表格化		中		0	1	223
+PCC1458C8E055	C	instruction	工程规范-交付结构		中		0	2	154
+PCC5CFFF29B2C	C	instruction	工程规范-交付结构		中		0	2	235
+PCCD4C3A34B76	C	instruction	工程规范-交付结构		中		0	2	263
+PCC30698E01CA	C	instruction	工程规范-验收清单		中		0	1	214
+PCC3724501CE4	C	instruction	工程规范-验收清单		中		0	1	174
+PCC8641F60E85	C	instruction	工程规范-验收清单		中		0	1	231
+PCC9BF3E992B5	C	instruction	工程规范-验收清单		中		0	1	164
+PCC1EACD2A7F0	C	instruction	数据工程-命名规范		中		0	1	233
+PCC21174FED0E	C	instruction	数据工程-命名规范		中		0	1	235
+PCC36D49C378C	C	instruction	数据工程-命名规范		中		0	1	233
+PCC3F238E6B87	C	instruction	数据工程-命名规范		中		0	1	235
+PCCA4FE9135FA	C	instruction	数据工程-命名规范		中		0	1	233
+PCCA62B81499E	C	instruction	数据工程-命名规范		中		0	1	233
+PCCBD87510E04	C	instruction	数据工程-命名规范		中		0	1	235
+PCCEAB2F91EDB	C	instruction	数据工程-命名规范		中		0	1	235
+PCC815FC7F0EE	C	instruction	数据工程-格式转换		中		0	1	146
+PCCD9047A6D9B	C	instruction	数据工程-格式转换		中		0	1	228
+PCC0C185EC237	C	instruction	数据工程-账册规范		中		0	1	203
+PCC346BAB0947	C	instruction	数据工程-账册规范		中		0	1	205
+PCC36ECD48A76	C	instruction	数据工程-账册规范		中		0	1	204
+PCC4FD22D86CD	C	instruction	数据工程-账册规范		中		0	1	203
+PCC54F590149F	C	instruction	数据工程-账册规范		中		0	1	203
+PCC615E6D8DFF	C	instruction	数据工程-账册规范		中		0	1	201
+PCC63A0635143	C	instruction	数据工程-账册规范		中		0	1	771
+PCC97A4DBCE75	C	instruction	数据工程-账册规范		中		0	1	202
+PCC9D10431D8B	C	instruction	数据工程-账册规范		中		0	1	612
+PCCAC48412D4B	C	instruction	数据工程-账册规范		中		0	1	201
+PCCBD1A521DF5	C	instruction	数据工程-账册规范		中		0	1	204
+PCCC245A5F227	C	instruction	数据工程-账册规范		中		0	1	201
+PCCEBA23D5977	C	instruction	数据工程-账册规范		中		0	1	545
+PCCEE14FBC553	C	instruction	数据工程-账册规范		中		0	1	204
+PCCF9172D1DA9	C	instruction	数据工程-账册规范		中		0	1	201
+PCC2CE326294C	C	qa	方法论-切片口径		中		0	1	110
+PCC3DC5E7A2AD	C	qa	方法论-切片口径		中		0	1	90
+PCC4467346D44	C	qa	方法论-切片口径		中		0	1	116
+PCCADE2EDFB91	C	qa	方法论-切片口径		中		0	1	159
+PCCAE03C3FAF7	C	qa	方法论-切片口径		中		0	1	164
+PCCB3E54EBEC6	C	qa	方法论-切片口径		中		0	1	165
+PCCB91ADCD4B2	C	qa	方法论-切片口径		中		0	1	126
+PCCBBDBEB7CF5	C	qa	方法论-切片口径		中		0	1	135
+PCCE1D79B6245	C	qa	方法论-切片口径		中		0	1	176
+PCCF99C996A7E	C	qa	方法论-切片口径		中		0	1	127
+PCC06A6A7E008	C	qa	方法论-工程通识		中		0	1	110
+PCC1515E56E38	C	qa	方法论-工程通识		中		0	1	110
+PCC156780DBDD	C	qa	方法论-工程通识		中		0	1	107
+PCC28666CC202	C	qa	方法论-工程通识		中		0	1	100
+PCC2E53EDDBF6	C	qa	方法论-工程通识		中		0	1	120
+PCC3789656909	C	qa	方法论-工程通识		中		0	1	102
+PCC57EBA8FDBD	C	qa	方法论-工程通识		中		0	1	114
+PCC618FA4FA4B	C	qa	方法论-工程通识		中		0	1	104
+PCC6D7A43F932	C	qa	方法论-工程通识		中		0	1	107
+PCC71C1F33E41	C	qa	方法论-工程通识		中		0	1	114
+PCC72A2DD9482	C	qa	方法论-工程通识		中		0	1	82
+PCC771A48AEF6	C	qa	方法论-工程通识		中		0	1	118
+PCC79EFA6AD0B	C	qa	方法论-工程通识		中		0	1	98
+PCC8486F59F5F	C	qa	方法论-工程通识		中		0	1	110
+PCC84E1E31054	C	qa	方法论-工程通识		中		0	1	121
+PCC9838F2C69C	C	qa	方法论-工程通识		中		0	1	106
+PCCA28A65CEEE	C	qa	方法论-工程通识		中		0	1	134
+PCCA29AB4A4E6	C	qa	方法论-工程通识		中		0	1	152
+PCCB97322741F	C	qa	方法论-工程通识		中		0	1	135
+PCCBAAF7F0DAA	C	qa	方法论-工程通识		中		0	1	117
+PCCBD23FDB037	C	qa	方法论-工程通识		中		0	1	189
+PCCE932EC0DE5	C	qa	方法论-工程通识		中		0	1	105
+PCCFB39FF415F	C	qa	方法论-工程通识		中		0	1	97
+PCC024C5FAC66	C	qa	方法论-数据工程		中		0	1	107
+PCC0CBA983A16	C	qa	方法论-数据工程		中		0	1	192
+PCC207FB4A21A	C	qa	方法论-数据工程		中		0	1	175
+PCC20BA81CD8E	C	qa	方法论-数据工程		中		0	1	126
+PCC226B5676BF	C	qa	方法论-数据工程		中		0	1	180
+PCC30DDB4B25E	C	qa	方法论-数据工程		高		0	1	220
+PCC37C6A47BC2	C	qa	方法论-数据工程		中		0	1	165
+PCC3C6AA79833	C	qa	方法论-数据工程		高		0	1	148
+PCC4092C17AFB	C	qa	方法论-数据工程		高		0	1	128
+PCC4E68817199	C	qa	方法论-数据工程		中		0	1	106
+PCC59FBD7406F	C	qa	方法论-数据工程		中		0	1	208
+PCC6354D7FC3A	C	qa	方法论-数据工程		中		0	1	136
+PCC659AF413B7	C	qa	方法论-数据工程		中		0	1	151
+PCC67ACBFD5F5	C	qa	方法论-数据工程		中		0	1	114
+PCC76D6A4D28D	C	qa	方法论-数据工程		中		0	1	167
+PCC8D1305656B	C	qa	方法论-数据工程		高		0	1	164
+PCC8E8B2C801B	C	qa	方法论-数据工程		中		0	1	109
+PCC91FFC95AE1	C	qa	方法论-数据工程		中		0	1	131
+PCC947E1CAC36	C	qa	方法论-数据工程		中		0	1	149
+PCC98F7817223	C	qa	方法论-数据工程		中		0	1	128
+PCC9A10A89A90	C	qa	方法论-数据工程		中		0	1	171
+PCC9E69D82350	C	qa	方法论-数据工程		中		0	1	133
+PCCA6127B64DC	C	qa	方法论-数据工程		中		0	1	169
+PCCAA31F23E43	C	qa	方法论-数据工程		中		0	1	146
+PCCAF5ACB1CDE	C	qa	方法论-数据工程		中		0	1	234
+PCCB482471178	C	qa	方法论-数据工程		中		0	1	179
+PCCB79B36C976	C	qa	方法论-数据工程		中		0	1	116
+PCCB90A1DFA38	C	qa	方法论-数据工程		中		0	1	164
+PCCBC00A16D6C	C	qa	方法论-数据工程		中		0	1	175
+PCCC3FFE52F15	C	qa	方法论-数据工程		中		0	1	168
+PCCC5BC4B9CE9	C	qa	方法论-数据工程		中		0	1	90
+PCCE93C7797C7	C	qa	方法论-数据工程		中		0	1	120
+PCCF1E723B793	C	qa	方法论-数据工程		中		0	1	142
+PCCF22EE2295E	C	qa	方法论-数据工程		中		0	1	150
+PCCFCD34683B1	C	qa	方法论-数据工程		高		0	1	94
+PCC01F8CE09AB	C	qa	知识层-FineWebEdu		中		0	1	131
+PCC0B3F87B90F	C	qa	知识层-FineWebEdu		中		0	1	148
+PCC11CAADA9E2	C	qa	知识层-FineWebEdu		中		0	1	119
+PCC12B5C48280	C	qa	知识层-FineWebEdu		中		0	1	118
+PCC169F7561DE	C	qa	知识层-FineWebEdu		中		0	1	132
+PCC2788CAAA29	C	qa	知识层-FineWebEdu		中		0	1	138
+PCC2E267FBB18	C	qa	知识层-FineWebEdu		中		0	1	93
+PCC30C4E2EC6F	C	qa	知识层-FineWebEdu		中		0	1	104
+PCC34A08F39C4	C	qa	知识层-FineWebEdu		中		0	1	127
+PCC358B327F4C	C	qa	知识层-FineWebEdu		中		0	1	106
+PCC4817EAD126	C	qa	知识层-FineWebEdu		中		0	1	148
+PCC5310284599	C	qa	知识层-FineWebEdu		中		0	1	155
+PCC540CC776D3	C	qa	知识层-FineWebEdu		中		0	1	105
+PCC72DF71BB47	C	qa	知识层-FineWebEdu		中		0	1	125
+PCC7C216E1A8D	C	qa	知识层-FineWebEdu		中		0	1	119
+PCC8961AA444C	C	qa	知识层-FineWebEdu		中		0	1	91
+PCCA5E6735FC5	C	qa	知识层-FineWebEdu		中		0	1	93
+PCCB0F70C4F8E	C	qa	知识层-FineWebEdu		中		0	1	111
+PCCC232E3B38D	C	qa	知识层-FineWebEdu		中		0	1	123
+PCCC494CC99D4	C	qa	知识层-FineWebEdu		中		0	1	112
+PCCD1F3CE2943	C	qa	知识层-FineWebEdu		中		0	1	107
+PCCE4C80DBFCF	C	qa	知识层-FineWebEdu		中		0	1	154
+PCC04CA7CD9C9	C	qa	知识层-教育通识		中		0	1	145
+PCC0E4FBFC515	C	qa	知识层-教育通识		中		0	1	161
+PCC17DB2AA09C	C	qa	知识层-教育通识		中		0	1	89
+PCC21065D7C4D	C	qa	知识层-教育通识		中		0	1	117
+PCC211DD1AA70	C	qa	知识层-教育通识		中		0	1	112
+PCC23D5538606	C	qa	知识层-教育通识		中		0	1	101
+PCC28D531E6D3	C	qa	知识层-教育通识		中		0	1	106
+PCC33BB775380	C	qa	知识层-教育通识		中		0	1	103
+PCC3F3C230AC8	C	qa	知识层-教育通识		中		0	1	133
+PCC5E73E56213	C	qa	知识层-教育通识		中		0	1	109
+PCC6F83694EB3	C	qa	知识层-教育通识		中		0	1	118
+PCC830D1A4CA6	C	qa	知识层-教育通识		中		0	1	112
+PCC917E31F90E	C	qa	知识层-教育通识		中		0	1	137
+PCC92469B007F	C	qa	知识层-教育通识		中		0	1	165
+PCCA94DF8DCC4	C	qa	知识层-教育通识		中		0	1	95
+PCCB4971FE40D	C	qa	知识层-教育通识		中		0	1	126
+PCCB6B8DD5623	C	qa	知识层-教育通识		中		0	1	97
+PCCB7B9798672	C	qa	知识层-教育通识		中		0	1	106
+PCCCDB6110D42	C	qa	知识层-教育通识		中		0	1	103
+PCCD9CCD34D10	C	qa	知识层-教育通识		中		0	1	104
+PCCEBC6715283	C	qa	知识层-教育通识		中		0	1	119
+PCCF11C5F16A5	C	qa	知识层-教育通识		中		0	1	110
+PCCF837FD45E8	C	qa	知识层-教育通识		中		0	1	113
+PCCF9DDA9A88E	C	qa	知识层-教育通识		中		0	1	111
+PCCFA324F59D3	C	qa	知识层-教育通识		中		0	1	87
+PCC0952E4F1B3	C	reasoning	推理-决策权衡		高		0	1	118
+PCC10B2A37FDC	C	reasoning	推理-决策权衡		高		0	1	203
+PCC36744BB354	C	reasoning	推理-决策权衡		高		0	1	182
+PCC36BE0A31D1	C	reasoning	推理-决策权衡		高		0	1	130
+PCC4FBCC63F0C	C	reasoning	推理-决策权衡		高		0	1	145
+PCC72DFA061BF	C	reasoning	推理-决策权衡		高		0	1	169
+PCCAF7D5398C4	C	reasoning	推理-决策权衡		高		0	1	177
+PCCCD2F9C371A	C	reasoning	推理-决策权衡		高		0	1	228
+PCC0246A32F45	C	reasoning	推理-分布解读		中		0	1	127
+PCC222D0DA134	C	reasoning	推理-分布解读		中		0	1	155
+PCC3B4F529335	C	reasoning	推理-分布解读		中		0	1	142
+PCC3D4AE50CB6	C	reasoning	推理-分布解读		中		0	1	195
+PCC7900DDD68D	C	reasoning	推理-分布解读		中		0	1	169
+PCC2C592F3934	C	reasoning	推理-反事实推演		高		0	1	186
+PCC6603895209	C	reasoning	推理-反事实推演		高		0	1	180
+PCC67F0C5EC03	C	reasoning	推理-反事实推演		高		0	1	141
+PCC7AB3FF2A26	C	reasoning	推理-反事实推演		高		0	1	145
+PCCB1739E3239	C	reasoning	推理-反事实推演		高		0	1	213
+PCCB9A668F4DA	C	reasoning	推理-反事实推演		高		0	1	173
+PCCD027773437	C	reasoning	推理-反事实推演		高		0	1	160
+PCCE78F7A788F	C	reasoning	推理-反事实推演		高		0	1	181
+PCC08417D0112	C	reasoning	推理-数值对账		中		0	1	150
+PCC1DB7F9571F	C	reasoning	推理-数值对账		高		0	1	274
+PCC4D5F3442CA	C	reasoning	推理-数值对账		中		0	1	255
+PCC53B6D59D43	C	reasoning	推理-数值对账		中		0	1	151
+PCC7CF5451B9B	C	reasoning	推理-数值对账		高		0	1	121
+PCC7EB2690C00	C	reasoning	推理-数值对账		中		0	1	163
+PCC7F6A4C9DA3	C	reasoning	推理-数值对账		中		0	1	168
+PCC896EE1108C	C	reasoning	推理-数值对账		中		0	1	107
+PCC8A2E07C3BA	C	reasoning	推理-数值对账		中		0	1	192
+PCC9895E1A346	C	reasoning	推理-数值对账		中		0	1	222
+PCCBBC26B26FC	C	reasoning	推理-数值对账		中		0	1	186
+PCCCF02229FCC	C	reasoning	推理-数值对账		中		0	1	345
+PCCCF2E5456A5	C	reasoning	推理-数值对账		高		0	1	113
+PCCDCE1453D2C	C	reasoning	推理-数值对账		中		0	1	186
+PCCEDC6E53E14	C	reasoning	推理-数值对账		中		0	1	116
+PCC15852A839A	C	reasoning	推理-根因诊断		中		0	1	154
+PCC3EEB1C6988	C	reasoning	推理-根因诊断		中		0	1	171
+PCC47D4CEBA7E	C	reasoning	推理-根因诊断		中		0	1	220
+PCC57E96187F3	C	reasoning	推理-根因诊断		中		0	1	148
+PCC6557BB268D	C	reasoning	推理-根因诊断		中		0	1	168
+PCC76F4C4AE24	C	reasoning	推理-根因诊断		中		0	1	144
+PCC90EF52207F	C	reasoning	推理-根因诊断		中		0	1	149
+PCC99AB018876	C	reasoning	推理-根因诊断		中		0	1	133
+PCCB797C0454C	C	reasoning	推理-根因诊断		中		0	1	132
+PCCC7019F3922	C	reasoning	推理-根因诊断		中		0	1	159
+PCCE1A67D7857	C	reasoning	推理-根因诊断		中		0	1	171
+PCCE74305E0CD	C	reasoning	推理-根因诊断		中		0	1	148
+PCC1CF9D3AB92	C	writing	工程写作-回执		中		0	1	104
+PCC56C87E69B0	C	writing	工程写作-回执		中		0	1	133
+PCC737F08CBDB	C	writing	工程写作-回执		中		0	1	132
+PCCA22E94EEC9	C	writing	工程写作-回执		中		0	1	133
+PCCC46CD304AE	C	writing	工程写作-回执		中		0	1	130
+PCCFBDB6D6809	C	writing	工程写作-回执		中		0	1	127
+PCC186F988A31	C	writing	工程写作-复盘		中		0	1	180
+PCC29FD5E002E	C	writing	工程写作-复盘		中		0	1	172
+PCC783C88866B	C	writing	工程写作-复盘		中		0	1	176
+PCC7F0405ED86	C	writing	工程写作-复盘		中		0	1	167
+PCCA7AEEDC94F	C	writing	工程写作-复盘		中		0	1	185
+PCCBD07E1F01A	C	writing	工程写作-复盘		中		0	1	180
+PCCCB6F309947	C	writing	工程写作-复盘		中		0	1	196
+PCCF5C0D120A7	C	writing	工程写作-复盘		中		0	1	192
+PCC4E0B9225CA	C	writing	工程写作-技术说明		中		0	1	216
+PCC545B14C179	C	writing	工程写作-技术说明		中		0	1	188
+PCC5E7AF1BF9B	C	writing	工程写作-技术说明		中		0	1	199
+PCC8818D5EA28	C	writing	工程写作-技术说明		中		0	1	167
+PCCA4D99DA326	C	writing	工程写作-技术说明		中		0	1	137
+PCCAF64FC1980	C	writing	工程写作-技术说明		中		0	1	206
+PCCB854EFED81	C	writing	工程写作-技术说明		中		0	1	141
+PCCB9A8890C2F	C	writing	工程写作-技术说明		中		0	1	188
+PCC28F48894BC	C	writing	工程写作-移交说明		中		0	1	223
+PCC81875C2773	C	writing	工程写作-移交说明		中		0	1	240
+PCCB5EFA08E14	C	writing	工程写作-移交说明		中		0	1	240
+PCCBB28A40EA9	C	writing	工程写作-移交说明		中		0	1	172
+PCCCB97CA052A	C	writing	工程写作-移交说明		中		0	1	171
+PCC2EFC09D875	C	writing	工程写作-策略文档		中		0	1	174
+PCCADAD13C7B1	C	writing	工程写作-策略文档		中		0	1	125
+PCCD9C198FDA1	C	writing	工程写作-策略文档		中		0	1	180
+PCCE8CC006091	C	writing	工程写作-策略文档		中		0	1	182
+PCC0B8C320621	C	writing	工程写作-运维备忘		中		0	1	351
+PCC66C7CA371D	C	writing	工程写作-运维备忘		中		0	1	343
+PCCD6CC45EF8A	C	writing	工程写作-运维备忘		中		0	1	338
+PCCDF699B02BF	C	writing	工程写作-运维备忘		中		0	1	346
+PCC9B5DAF4465	C	writing	工程写作-里程碑简报		中		0	1	236
+PCCBF5FFE8B5B	C	writing	工程写作-里程碑简报		中		0	1	242
+PCCFA5E5BB771	C	writing	工程写作-里程碑简报		中		0	1	246
+PCC4B41D45B76	C	writing	工程写作-闭账简报		中		0	1	174
+PCC5D01A4E550	C	writing	工程写作-闭账简报		中		0	1	152
+PCC931474A294	C	writing	工程写作-闭账简报		中		0	1	151
+PCCA1B7B20202	C	writing	工程写作-闭账简报		中		0	1	155

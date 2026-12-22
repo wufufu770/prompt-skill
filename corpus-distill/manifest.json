@@ -1,0 +1,49 @@
+{
+  "manifest_version": 1,
+  "module_id": "local.corpus-distill",
+  "name": "corpus-distill",
+  "version": "2.1.0",
+  "module_type": "skill",
+  "description": "语料蒸馏与账册审计：知识核作答（六域范式 + 交付硬门）+ 采集审计流水线（四闸对账 + 闭账归档）。",
+  "entrypoints": {
+    "skill": "SKILL.md",
+    "scripts": {
+      "query": "scripts/golden_query.py",
+      "sample": "scripts/golden_sample.py",
+      "selfcheck": "scripts/selfcheck.py",
+      "migrate": "scripts/migrate_paradigms.py",
+      "lint": "scripts/lint_paradigms.py",
+      "ledger": "scripts/zipbook.py",
+      "register": "scripts/register.py"
+    },
+    "daemons": {
+      "watch": "scripts/inbox-watch.sh",
+      "reconcile": "scripts/batch-recv-reconcile.sh"
+    }
+  },
+  "compatibility": {
+    "min_python": "3.8",
+    "third_party_deps": [],
+    "notes": "全部脚本仅用 Python 标准库与 POSIX shell；无第三方依赖是刻意约束，勿引入运行时依赖。"
+  },
+  "permissions": {
+    "network": false,
+    "filesystem_write_scope": [
+      "workspace",
+      "~/.config/capsa-style state dir"
+    ],
+    "exec_scope": [
+      "scripts/zipbook.py",
+      "scripts/register.py"
+    ],
+    "notes": "本 skill 不申请网络权限；采集审计脚本只读写本机 corpus 目录与账册 TSV。"
+  },
+  "integrity": {
+    "paradigms_schema": "references/paradigms.schema.json",
+    "provenance_policy": "references/provenance-policy.md",
+    "data_lint": "scripts/lint_paradigms.py"
+  },
+  "dependencies": {},
+  "license": "MIT",
+  "publisher": "local"
+}

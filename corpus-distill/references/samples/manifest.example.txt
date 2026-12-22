@@ -1,0 +1,9 @@
+route: a
+source: flan
+part: 01
+rows: 522311
+sample_decl: 全量（FLAN-v2 镜像分片 01/89，唯一 prompt 口径）
+lineage: 与已采 OpenOrca/SlimOrca/dolphin 同源派生，唯一 prompt 口径 + 跨波哈希闸门，重叠只计数不强拦
+hashbook_root: corpus/03-dedup/route-a-w11-hashbook
+hashbook: route-a-hashes-src-flan.tsv.gz,<sha256>,522311
+files: flan-part01.jsonl.gz,522311
