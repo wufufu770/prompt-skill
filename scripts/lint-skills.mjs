@@ -4,6 +4,7 @@
  *
  * 断言清单：
  *   1. 内核完整性：_spec-core 三文件存在；每个子 skill 的生成前置引用三文件且定位为相对同级路径
+ *      （frontmatter 声明 `kernel: none` 的独立 skill 不属该体系，跳过内核引用断言）
  *   2. 全文无绝对路径（/root/、/home/、/Users/、C:\），扫描范围 = 仓库根全部 .md（含 README/ROADMAP 与 skills/**）
  *   3. 单一事实源：内核正文未被复制——铁律哨兵从 core-laws.md 的「## 铁律 N」标题与铁律表行动态提取，
  *      内核新增铁律自动纳入保护，无需改本脚本
@@ -50,6 +51,9 @@ if (!/##\s*内核加载协议/.test(protocolText)) fail(`${KERNEL}/protocol.md �
 if (!/无内核降级模式/.test(protocolText)) fail(`${KERNEL}/protocol.md 缺少无内核降级模式定义`);
 for (const dir of subSkillDirs) {
   const text = readFileSync(join(SKILLS_DIR, dir, 'SKILL.md'), 'utf8');
+  // 独立 skill（frontmatter 声明 kernel: none）不属 _spec-core 体系，跳过内核引用断言
+  const head = frontmatterBlock(text, `${dir}/SKILL.md`);
+  if (/^kernel:\s*none\s*$/m.test(head)) continue;
   for (const f of ['core-laws.md', 'protocol.md', 'structure.md']) {
     if (!text.includes(f)) fail(`${dir}/SKILL.md 未引用内核文件 ${f}`);
   }

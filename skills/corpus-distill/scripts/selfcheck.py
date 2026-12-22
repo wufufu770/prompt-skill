@@ -54,7 +54,7 @@ HASHED = re.compile(r"\b[0-9a-f]{16}\b|\b[0-9a-f]{32}\b|\b[0-9a-f]{64}\b")
 BIG_NUM = re.compile(r"(?<![\d,.])\d{7,}(?![\d,.])")
 COMMA_NUM = re.compile(r"\d{1,3}(?:,\d{3})+")
 
-CODE_BLOCK = re.compile(r"^\s*\`\`\`([A-Za-z0-9+#\-]*)\s*$", re.M)
+CODE_BLOCK = re.compile(r"^\s*```([A-Za-z0-9+#\-]*)\s*$", re.M)
 
 CJK = re.compile(r"[一-鿿]")
 LATIN = re.compile(r"[A-Za-z]")
@@ -187,7 +187,7 @@ class Checker(object):
         if BIG_NUM.search(self.text) and not COMMA_NUM.search(self.text):
             issues.append("账目大数未加千分位（rubric §3：账目大数千分位）")
         blocks = CODE_BLOCK.findall(self.text)
-        if "\`\`\`" in self.text and blocks and not any(b.strip() for b in blocks):
+        if "```" in self.text and blocks and not any(b.strip() for b in blocks):
             issues.append("代码块未标注语言（rubric §2：代码一律 fenced block + 语言标注）")
         self.gate("G5", not issues, "格式规范：" + "；".join(issues) if issues else "格式合规")
 

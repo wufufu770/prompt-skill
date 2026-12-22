@@ -2,7 +2,7 @@
 
 IT 项目实现规格生成 skill 体系（opencode Agent Skills）。把一句模糊需求变成**可开工、可验收**的工程规格：像素级、帧级、可验证。
 
-> v2.3 · 14 个领域 skill + 共享内核 · 静态断言：`node scripts/lint-skills.mjs` · 行为回归：`evals/`（promptfoo）· 迭代计划见 [ROADMAP.md](ROADMAP.md)
+> v2.4 · 14 个领域 skill + 共享内核 + 独立 skill `corpus-distill` · 静态断言：`node scripts/lint-skills.mjs` · 行为回归：`evals/`（promptfoo）· 迭代计划见 [ROADMAP.md](ROADMAP.md)
 
 ## 质量保障（可复现）
 
@@ -49,6 +49,36 @@ skills/
     └── grc                      等保2.0/ISO27001/GDPR/密码学参数/风险登记册
 ```
 
+`corpus-distill` 是独立 skill（不依赖 `_spec-core`，frontmatter 声明 `kernel: none`），同样放在 `skills/` 下：
+
+```
+skills/corpus-distill/
+├── SKILL.md                      双轨路由：先判轨，再按轨执行
+├── manifest.json                 机器可读元数据（entrypoints / permissions / integrity）
+├── references/                   规范与数据层
+│   ├── paradigms.jsonl           414 张范式卡（A 路形态骨架 48 + C 路真知识 366）
+│   ├── paradigms-index.tsv        检索索引  ·  paradigms.schema.json  JSON Schema
+│   ├── rubric.md                 六域正模式 / 红线 / 长度分区 / 双尺评分
+│   ├── coverage-map.md           六域词表与检索路由  ·  provenance-policy.md  溯源口径（A-1 / C-2）
+│   ├── four-gate-audit.md         四闸判据  ·  closing-sop.md  三路闭账  ·  sharding-delivery.md  分片投站
+│   └── strategy-spectrum.md      采集策略 V1–V5  ·  samples/  账册样例三件
+├── scripts/                      golden_query / golden_sample / selfcheck / migrate / lint
+│                                 + zipbook（四闸账册中枢）/ register / 两个守护脚本
+```
+
+## corpus-distill（独立 skill）
+
+语料蒸馏与账册审计双轨 skill，不依赖 `_spec-core`。**先判轨，再按轨执行**：
+
+| 用户在做什么 | 轨道 | 产出 |
+|---|---|---|
+| 讲解代码 / 数值对账 / 复盘 / 回执简报 / 按规范作答 | 轨道一 · 知识核作答 | 一个成品答案 |
+| 采集 / 打包 / 投站 / 审包 / 四闸 / 闭账 / 删源 | 轨道二 · 采集审计流水线 | 一批合规数据 |
+
+轨道一按六域（qa / instruction / code / reasoning / writing / dialogue）定域，从 414 张范式卡对齐形态后作答，交付前必须过 `selfcheck.py` 五道硬门（红线 / 长度分区 / 骨架逃逸 / 语种匹配 / 格式规范）。轨道二以 `zipbook.py` 为四闸账册中枢：zip 完整性、manifest 行数与 zip 实数一致、哈希账交叉核对、manifest 行数等于账行合计，零差异才放行。
+
+退出码契约（CI 可直接用）：`0` 成功 · `2` 参数错误 · `3` 对账未过或闸拒 · `4` 批处理空跑。
+
 ## 安装
 
 ```bash
@@ -78,6 +108,8 @@ cp -r skills/* ~/.config/opencode/skills/
 - "写一个微服务 API 的规范" → 路由 `fs-spec-backend`
 - "出个 EduSRC 测试计划和报告模板" → 路由 `sec-spec-web-pentest`
 - "我需要一份详细实现规格" → 总纲追问收敛后处理
+- "讲解这段代码并做个数值对账" → 路由 `corpus-distill` 轨道一
+- "把这个采集包投站审一下、四闸对账" → 路由 `corpus-distill` 轨道二
 
 ## License
 

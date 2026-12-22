@@ -3,6 +3,7 @@ name: corpus-distill
 description: 语料蒸馏与账册审计双轨 skill。①知识核作答：按六域范式产出结构化作答，交付前过 selfcheck 硬门。②采集审计：投站包到件即审、四闸对账、闭账归档。触发：讲解代码/数值对账/复盘/回执简报/按规范作答/采集语料/审包/四闸/闭账。
 version: 2.1.0
 license: MIT
+kernel: none
 ---
 
 # 语料蒸馏（corpus-distill）v2.1
@@ -173,4 +174,10 @@ python3 scripts/zipbook.py --help        # 四闸账册中枢
 ✓ 规范：五总纲无违反、红线零命中、长度在分区内
 ✓ 硬门：selfcheck 5 门全过
 ✓ 诚实：数字有出处、不确定处显式标注、未冒称语料原文
+
+## 不适用（When NOT to use）
+
+- IT 项目实现规格生成（接口/架构/验收规格）归 it-project-spec-generator 体系，不在本 skill 范围。
+- 无在盘语料、无账册的普通编码与闲聊任务，按常规流程处理，不必加载本 skill。
+- 未获授权的采集目标不处理——采集审计只对已授权来源执行。
 ```
